@@ -50,9 +50,9 @@ body::before {
   pointer-events: none;
   background-image: url("./assets/bg-crown.png");
   background-repeat: no-repeat;
-  background-position: right 8% 36%;
+  background-position: right 8% top 36%;
   background-size: min(460px, 68vw);
-  opacity: 0.28;
+  opacity: 0.42;
   filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.65));
 }
 
