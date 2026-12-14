@@ -14,15 +14,16 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" type="image/png" href="./assets/previews/trident.png" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="container nav-inner">
         <a class="brand" href="#top">
-          <span class="brand-icon">
-            <img class="pixel" src="./assets/previews/trial_spawner.png" alt="Thunder SMP Pack icon" />
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
           </span>
           <span>
             Thunder SMP Pack
@@ -32,7 +33,6 @@
 
         <nav class="nav-links" aria-label="Primary">
           <a href="#highlights">Highlights</a>
-          <a href="#showcase">Showcase</a>
           <a href="#install">Install Guide</a>
         </nav>
 
@@ -49,166 +49,44 @@
 
     <main id="top">
       <section class="hero">
-        <div class="container hero-grid">
-          <div>
-            <span class="eyebrow">
-              <span class="eyebrow-dot"></span>
-              THUNDER SMP · LUANTI &amp; MINECLONIA
-            </span>
-            <h1>
-              <span class="accent">Thunder SMP</span> Texture Pack
-            </h1>
-            <p class="hero-lead">
-              A fablously texture by <strong>not_rutik55</strong>.
-            </p>
+        <div class="container hero-single">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            THUNDER SMP · LUANTI &amp; MINECLONIA
+          </span>
+          <h1>
+            <span class="accent">Thunder SMP</span> Texture Pack
+          </h1>
+          <p class="hero-lead">
+            A fablously texture by <strong>not_rutik55</strong>.
+          </p>
 
-            <div class="download-box">
-              <div class="cta-row">
-                <a
-                  id="hero-download-btn"
-                  class="btn-primary"
-                  href="./downloads/Thunder_smp_pack_by_not_rutik55.zip"
-                  download="Thunder_smp_pack_by_not_rutik55.zip"
-                  data-download-trigger
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                  </svg>
-                  Download Pack (.zip)
-                </a>
-                <a class="btn-secondary" href="#install">How to Install</a>
-              </div>
+          <div class="download-box">
+            <div class="cta-row">
+              <a
+                id="hero-download-btn"
+                class="btn-primary"
+                href="./downloads/Thunder_smp_pack_by_not_rutik55.zip"
+                download="Thunder_smp_pack_by_not_rutik55.zip"
+                data-download-trigger
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Pack (.zip)
+              </a>
+              <a class="btn-secondary" href="#install">How to Install</a>
+            </div>
 
-              <div class="pack-facts">
-                <span>Resolution: <strong>16×16 px</strong></span>
-                <span>Size: <strong id="pack-size-label">3.35 MB</strong></span>
-                <span>Folder: <strong>Thunder_smp_pack_by_not_rutik55</strong></span>
-                <span>By: <strong>not_rutik55</strong></span>
-              </div>
+            <div class="pack-facts">
+              <span>Resolution: <strong>16×16 px</strong></span>
+              <span>Size: <strong id="pack-size-label">3.35 MB</strong></span>
+              <span>Folder: <strong>Thunder_smp_pack_by_not_rutik55</strong></span>
+              <span>By: <strong>not_rutik55</strong></span>
             </div>
           </div>
-
-          <aside class="stage-card" aria-label="Interactive texture showcase">
-            <div class="stage-top">
-              <span class="stage-badge">TEXTURE PREVIEW</span>
-              <span class="stage-author">by not_rutik55</span>
-            </div>
-
-            <div class="spotlight">
-              <div class="spotlight-frame">
-                <img id="spotlight-img" class="pixel" src="./assets/previews/trial_spawner.png" alt="Selected texture preview" />
-              </div>
-              <div>
-                <span id="spotlight-tag" class="spotlight-tag">COPPER &amp; TRIALS</span>
-                <h2 id="spotlight-title" class="spotlight-title">Trial Spawner</h2>
-                <p id="spotlight-desc" class="spotlight-desc">
-                  Glowing trial chamber spawner texture in crisp 16×16 detail.
-                </p>
-              </div>
-            </div>
-
-            <div class="slot-grid" id="inspector-slots">
-              <button
-                type="button"
-                class="slot-btn is-active"
-                data-img="./assets/previews/trial_spawner.png"
-                data-tag="COPPER &amp; TRIALS"
-                data-title="Trial Spawner"
-                data-desc="Glowing trial chamber spawner texture in crisp 16×16 detail."
-              >
-                <img class="pixel" src="./assets/previews/trial_spawner.png" alt="Trial Spawner" />
-                <span>Spawner</span>
-              </button>
-
-              <button
-                type="button"
-                class="slot-btn"
-                data-img="./assets/previews/trident.png"
-                data-tag="COMBAT &amp; GEAR"
-                data-title="Trident"
-                data-desc="Ocean-teal trident weapon sprite and projectile styling."
-              >
-                <img class="pixel" src="./assets/previews/trident.png" alt="Trident" />
-                <span>Trident</span>
-              </button>
-
-              <button
-                type="button"
-                class="slot-btn"
-                data-img="./assets/previews/elytra.png"
-                data-tag="COMBAT &amp; GEAR"
-                data-title="Elytra"
-                data-desc="Sleek grey-wing elytra design ready for flight."
-              >
-                <img class="pixel" src="./assets/previews/elytra.png" alt="Elytra" />
-                <span>Elytra</span>
-              </button>
-
-              <button
-                type="button"
-                class="slot-btn"
-                data-img="./assets/previews/copper_helmet.png"
-                data-tag="COPPER &amp; TRIALS"
-                data-title="Copper Gear"
-                data-desc="Warm metallic copper armor and tool textures."
-              >
-                <img class="pixel" src="./assets/previews/copper_helmet.png" alt="Copper Helmet" />
-                <span>Copper</span>
-              </button>
-
-              <button
-                type="button"
-                class="slot-btn"
-                data-img="./assets/previews/end_crystal.png"
-                data-tag="ENTITIES &amp; WORLD"
-                data-title="End Crystal"
-                data-desc="Vibrant End crystal sprite and glow styling."
-              >
-                <img class="pixel" src="./assets/previews/end_crystal.png" alt="End Crystal" />
-                <span>Crystal</span>
-              </button>
-
-              <button
-                type="button"
-                class="slot-btn"
-                data-img="./assets/previews/bolt_trim.png"
-                data-tag="ARMOR TRIMS"
-                data-title="Armor Trims"
-                data-desc="Detailed smithing trim templates and armor patterns."
-              >
-                <img class="pixel" src="./assets/previews/bolt_trim.png" alt="Bolt Armor Trim" />
-                <span>Trims</span>
-              </button>
-
-              <button
-                type="button"
-                class="slot-btn"
-                data-img="./assets/previews/heavy_core.png"
-                data-tag="COPPER &amp; TRIALS"
-                data-title="Heavy Core"
-                data-desc="Detailed dungeon-vault heavy core block faces."
-              >
-                <img class="pixel" src="./assets/previews/heavy_core.png" alt="Heavy Core" />
-                <span>Heavy Core</span>
-              </button>
-
-              <button
-                type="button"
-                class="slot-btn"
-                data-img="./assets/previews/spear_charged.png"
-                data-tag="COMBAT &amp; GEAR"
-                data-title="Spear Set"
-                data-desc="Spear combat textures included inside the pack."
-              >
-                <img class="pixel" src="./assets/previews/spear_charged.png" alt="Charged Spear" />
-                <span>Spear</span>
-              </button>
-            </div>
-
-            <p class="stage-hint">Click any slot above to preview textures from the pack.</p>
-          </aside>
         </div>
       </section>
 
@@ -223,158 +101,24 @@
 
           <div class="feature-grid">
             <article class="feature-card">
-              <h3>
-                <img class="pixel" src="./assets/previews/bolt_trim.png" alt="" />
-                Armor &amp; Smithing Trims
-              </h3>
+              <h3>Armor &amp; Smithing Trims</h3>
               <p>
                 Sharp armor sets, trims, and elytra visuals styled cleanly for server play.
               </p>
             </article>
 
             <article class="feature-card">
-              <h3>
-                <img class="pixel" src="./assets/previews/copper_pickaxe.png" alt="" />
-                Copper, Spawners &amp; World
-              </h3>
+              <h3>Copper, Spawners &amp; World</h3>
               <p>
                 Complete copper tools, bulbs, heavy cores, mob spawners, and trial chamber blocks.
               </p>
             </article>
 
             <article class="feature-card">
-              <h3>
-                <img class="pixel" src="./assets/previews/crosshair.png" alt="" />
-                Clean PvP &amp; HUD
-              </h3>
+              <h3>Clean PvP &amp; HUD</h3>
               <p>
                 Minimal crosshair, weapons, crystals, and spear textures ready for Thunder SMP.
               </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="showcase">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Texture Showcase</h2>
-              <p>Preview items, blocks, entities, and HUD sprites inside the pack.</p>
-            </div>
-
-            <div class="filter-bar" role="tablist" aria-label="Filter showcase by category">
-              <button type="button" class="filter-pill is-active" data-filter="all">All</button>
-              <button type="button" class="filter-pill" data-filter="combat">Combat &amp; Gear</button>
-              <button type="button" class="filter-pill" data-filter="trials">Copper &amp; Trials</button>
-              <button type="button" class="filter-pill" data-filter="world">Entities &amp; HUD</button>
-            </div>
-          </div>
-
-          <div class="showcase-grid" id="showcase-grid">
-            <article class="tex-card" data-category="trials">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/trial_spawner.png" alt="Active Trial Spawner" /></div>
-              <div class="tex-meta"><span class="tex-cat">TRIALS</span><span class="tex-res">16×16</span></div>
-              <h4>Trial Spawner</h4>
-              <p>Glowing orange spawner block texture.</p>
-            </article>
-
-            <article class="tex-card" data-category="trials">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/trial_spawner_ominous.png" alt="Ominous Trial Spawner" /></div>
-              <div class="tex-meta"><span class="tex-cat">TRIALS</span><span class="tex-res">16×16</span></div>
-              <h4>Ominous Trial Spawner</h4>
-              <p>Soul-blue ominous spawner texture.</p>
-            </article>
-
-            <article class="tex-card" data-category="trials">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/mob_spawner.png" alt="Mob Spawner" /></div>
-              <div class="tex-meta"><span class="tex-cat">BLOCKS</span><span class="tex-res">16×16</span></div>
-              <h4>Mob Spawner</h4>
-              <p>Classic iron-cage spawner block.</p>
-            </article>
-
-            <article class="tex-card" data-category="combat">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/trident.png" alt="Trident" /></div>
-              <div class="tex-meta"><span class="tex-cat">COMBAT</span><span class="tex-res">16×16</span></div>
-              <h4>Trident</h4>
-              <p>Prismarine trident weapon texture.</p>
-            </article>
-
-            <article class="tex-card" data-category="combat">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/elytra.png" alt="Elytra" /></div>
-              <div class="tex-meta"><span class="tex-cat">GEAR</span><span class="tex-res">16×16</span></div>
-              <h4>Elytra</h4>
-              <p>Sleek wing and inventory sprite.</p>
-            </article>
-
-            <article class="tex-card" data-category="trials">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/copper_helmet.png" alt="Copper Armor" /></div>
-              <div class="tex-meta"><span class="tex-cat">COPPER</span><span class="tex-res">16×16</span></div>
-              <h4>Copper Armor</h4>
-              <p>Polished copper armor set sprites.</p>
-            </article>
-
-            <article class="tex-card" data-category="trials">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/copper_pickaxe.png" alt="Copper Tools" /></div>
-              <div class="tex-meta"><span class="tex-cat">COPPER</span><span class="tex-res">16×16</span></div>
-              <h4>Copper Tools</h4>
-              <p>Copper pickaxe and combat tools.</p>
-            </article>
-
-            <article class="tex-card" data-category="trials">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/copper_bulb.png" alt="Copper Bulb" /></div>
-              <div class="tex-meta"><span class="tex-cat">REDSTONE</span><span class="tex-res">16×16</span></div>
-              <h4>Copper Bulb</h4>
-              <p>Glowing redstone copper bulb block.</p>
-            </article>
-
-            <article class="tex-card" data-category="combat">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/bolt_trim.png" alt="Bolt Armor Trim" /></div>
-              <div class="tex-meta"><span class="tex-cat">TRIMS</span><span class="tex-res">16×16</span></div>
-              <h4>Bolt Armor Trim</h4>
-              <p>Bolt smithing trim template &amp; overlay.</p>
-            </article>
-
-            <article class="tex-card" data-category="combat">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/silence_trim.png" alt="Silence Armor Trim" /></div>
-              <div class="tex-meta"><span class="tex-cat">TRIMS</span><span class="tex-res">16×16</span></div>
-              <h4>Silence Armor Trim</h4>
-              <p>Deep-dark smithing trim template.</p>
-            </article>
-
-            <article class="tex-card" data-category="trials">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/heavy_core.png" alt="Heavy Core" /></div>
-              <div class="tex-meta"><span class="tex-cat">BLOCKS</span><span class="tex-res">16×16</span></div>
-              <h4>Heavy Core</h4>
-              <p>Heavy core block texture.</p>
-            </article>
-
-            <article class="tex-card" data-category="world">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/end_crystal.png" alt="End Crystal" /></div>
-              <div class="tex-meta"><span class="tex-cat">ENTITIES</span><span class="tex-res">16×16</span></div>
-              <h4>End Crystal</h4>
-              <p>End crystal item and crystal cage.</p>
-            </article>
-
-            <article class="tex-card" data-category="combat">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/diamond_sword.png" alt="Diamond Sword" /></div>
-              <div class="tex-meta"><span class="tex-cat">COMBAT</span><span class="tex-res">16×16</span></div>
-              <h4>Combat Weapons</h4>
-              <p>Crisp 16×16 swords and axes.</p>
-            </article>
-
-            <article class="tex-card" data-category="combat">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/spear_charged.png" alt="Spear" /></div>
-              <div class="tex-meta"><span class="tex-cat">SPEAR</span><span class="tex-res">32×32</span></div>
-              <h4>Spear Pack Folder</h4>
-              <p>Extra spear textures included in <code>spear/</code>.</p>
-            </article>
-
-            <article class="tex-card" data-category="world">
-              <div class="tex-thumb"><img class="pixel" src="./assets/previews/crosshair.png" alt="Crosshair" /></div>
-              <div class="tex-meta"><span class="tex-cat">HUD</span><span class="tex-res">60×60</span></div>
-              <h4>Crosshair</h4>
-              <p>Clean center crosshair HUD.</p>
             </article>
           </div>
         </div>

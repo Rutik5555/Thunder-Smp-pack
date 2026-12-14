@@ -37,46 +37,6 @@ function initDownloadConfig() {
   });
 }
 
-function initInspector() {
-  const img = document.getElementById("spotlight-img");
-  const tag = document.getElementById("spotlight-tag");
-  const title = document.getElementById("spotlight-title");
-  const desc = document.getElementById("spotlight-desc");
-  const buttons = document.querySelectorAll("#inspector-slots .slot-btn");
-
-  buttons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      buttons.forEach((b) => b.classList.remove("is-active"));
-      btn.classList.add("is-active");
-      if (img) {
-        img.src = btn.dataset.img || "";
-        img.alt = btn.dataset.title || "Texture preview";
-      }
-      if (tag) tag.textContent = btn.dataset.tag || "";
-      if (title) title.textContent = btn.dataset.title || "";
-      if (desc) desc.textContent = btn.dataset.desc || "";
-    });
-  });
-}
-
-function initFilters() {
-  const pills = document.querySelectorAll(".filter-pill");
-  const cards = document.querySelectorAll("#showcase-grid .tex-card");
-
-  pills.forEach((pill) => {
-    pill.addEventListener("click", () => {
-      const target = pill.dataset.filter || "all";
-      pills.forEach((p) => p.classList.remove("is-active"));
-      pill.classList.add("is-active");
-
-      cards.forEach((card) => {
-        const match = target === "all" || card.dataset.category === target;
-        card.classList.toggle("is-hidden", !match);
-      });
-    });
-  });
-}
-
 function initInstallTabs() {
   const tabs = document.querySelectorAll(".tab-btn");
   const panels = document.querySelectorAll(".tab-panel");
@@ -106,7 +66,5 @@ function initCopyButtons() {
 }
 
 initDownloadConfig();
-initInspector();
-initFilters();
 initInstallTabs();
 initCopyButtons();
