@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uncomment the line below if you host the pack zip externally / privately
+# instead of committing binary assets to a public Git repository:
+# downloads/*.zip
