@@ -5,8 +5,8 @@
 const PACK_CONFIG = {
   downloadUrl: "./downloads/Thunder_smp_pack_by_not_rutik55.zip",
   fileName: "Thunder_smp_pack_by_not_rutik55.zip",
-  sizeLabel: "3.35 MB",
-  sha256Prefix: "4f69d8bebffb2063",
+  sizeLabel: "3.18 MB",
+  sha256Prefix: "42246a90939c2d1f",
 };
 
 const toastEl = document.getElementById("toast");
